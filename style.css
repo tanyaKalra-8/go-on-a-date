@@ -107,6 +107,8 @@ h1 {
     transition: transform 0.15s, box-shadow 0.15s;
     box-shadow: 0 6px 20px rgba(76, 175, 80, 0.45);
     letter-spacing: 1px;
+    position: relative;
+    z-index: 10;
 }
 
 #yes-btn:hover {
@@ -128,7 +130,7 @@ h1 {
     font-family: 'Nunito', sans-serif;
     padding: 12px 28px;
     cursor: pointer;
-    transition: background 0.2s, left 0.25s ease, top 0.25s ease;
+    transition: all 0.2s ease;
     box-shadow: 0 4px 14px rgba(231, 76, 60, 0.4);
 }
 
